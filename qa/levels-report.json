@@ -1,0 +1,253 @@
+{
+  "story": {
+    "puzzles": 192,
+    "steps": [
+      2,
+      11
+    ],
+    "avg": 5.71,
+    "states": 8102,
+    "largest": 295,
+    "actionsTested": 72918,
+    "legal": 21293,
+    "dead": 1547,
+    "swap": 80,
+    "timed": 66,
+    "irrelevantH": 0,
+    "irrelevantK": 0,
+    "hiddenH": 0,
+    "hiddenK": 0
+  },
+  "challenge": {
+    "puzzles": 365,
+    "steps": [
+      3,
+      9
+    ],
+    "avg": 5.69,
+    "states": 15165,
+    "largest": 259,
+    "actionsTested": 136485,
+    "legal": 40320,
+    "dead": 1918,
+    "swap": 128,
+    "timed": 70,
+    "irrelevantH": 0,
+    "irrelevantK": 0,
+    "hiddenH": 0,
+    "hiddenK": 0
+  },
+  "chapters": [
+    {
+      "puzzles": 24,
+      "steps": [
+        2,
+        6
+      ],
+      "avg": 4.04,
+      "states": 467,
+      "largest": 28,
+      "actionsTested": 4203,
+      "legal": 1284,
+      "dead": 23,
+      "swap": 0,
+      "timed": 0,
+      "irrelevantH": 0,
+      "irrelevantK": 0,
+      "hiddenH": 0,
+      "hiddenK": 0
+    },
+    {
+      "puzzles": 24,
+      "steps": [
+        3,
+        7
+      ],
+      "avg": 4.92,
+      "states": 535,
+      "largest": 38,
+      "actionsTested": 4815,
+      "legal": 1163,
+      "dead": 95,
+      "swap": 20,
+      "timed": 15,
+      "irrelevantH": 0,
+      "irrelevantK": 0,
+      "hiddenH": 0,
+      "hiddenK": 0
+    },
+    {
+      "puzzles": 24,
+      "steps": [
+        3,
+        7
+      ],
+      "avg": 4.83,
+      "states": 506,
+      "largest": 46,
+      "actionsTested": 4554,
+      "legal": 1156,
+      "dead": 71,
+      "swap": 6,
+      "timed": 6,
+      "irrelevantH": 0,
+      "irrelevantK": 0,
+      "hiddenH": 0,
+      "hiddenK": 0
+    },
+    {
+      "puzzles": 24,
+      "steps": [
+        3,
+        7
+      ],
+      "avg": 4.88,
+      "states": 536,
+      "largest": 42,
+      "actionsTested": 4824,
+      "legal": 1306,
+      "dead": 69,
+      "swap": 6,
+      "timed": 6,
+      "irrelevantH": 0,
+      "irrelevantK": 0,
+      "hiddenH": 0,
+      "hiddenK": 0
+    },
+    {
+      "puzzles": 24,
+      "steps": [
+        3,
+        8
+      ],
+      "avg": 5.58,
+      "states": 1734,
+      "largest": 286,
+      "actionsTested": 15606,
+      "legal": 5098,
+      "dead": 302,
+      "swap": 0,
+      "timed": 0,
+      "irrelevantH": 0,
+      "irrelevantK": 0,
+      "hiddenH": 0,
+      "hiddenK": 0
+    },
+    {
+      "puzzles": 24,
+      "steps": [
+        5,
+        9
+      ],
+      "avg": 6.5,
+      "states": 1462,
+      "largest": 126,
+      "actionsTested": 13158,
+      "legal": 3994,
+      "dead": 283,
+      "swap": 0,
+      "timed": 0,
+      "irrelevantH": 0,
+      "irrelevantK": 0,
+      "hiddenH": 0,
+      "hiddenK": 0
+    },
+    {
+      "puzzles": 24,
+      "steps": [
+        5,
+        9
+      ],
+      "avg": 7.04,
+      "states": 1709,
+      "largest": 295,
+      "actionsTested": 15381,
+      "legal": 4565,
+      "dead": 382,
+      "swap": 24,
+      "timed": 21,
+      "irrelevantH": 0,
+      "irrelevantK": 0,
+      "hiddenH": 0,
+      "hiddenK": 0
+    },
+    {
+      "puzzles": 24,
+      "steps": [
+        6,
+        11
+      ],
+      "avg": 7.88,
+      "states": 1153,
+      "largest": 192,
+      "actionsTested": 10377,
+      "legal": 2727,
+      "dead": 322,
+      "swap": 24,
+      "timed": 18,
+      "irrelevantH": 0,
+      "irrelevantK": 0,
+      "hiddenH": 0,
+      "hiddenK": 0
+    }
+  ],
+  "tiers": [
+    {
+      "puzzles": 120,
+      "steps": [
+        3,
+        5
+      ],
+      "avg": 3.93,
+      "states": 2880,
+      "largest": 137,
+      "actionsTested": 25920,
+      "legal": 8130,
+      "dead": 88,
+      "swap": 8,
+      "timed": 3,
+      "irrelevantH": 0,
+      "irrelevantK": 0,
+      "hiddenH": 0,
+      "hiddenK": 0
+    },
+    {
+      "puzzles": 120,
+      "steps": [
+        5,
+        6
+      ],
+      "avg": 5.47,
+      "states": 4366,
+      "largest": 150,
+      "actionsTested": 39294,
+      "legal": 11921,
+      "dead": 386,
+      "swap": 40,
+      "timed": 24,
+      "irrelevantH": 0,
+      "irrelevantK": 0,
+      "hiddenH": 0,
+      "hiddenK": 0
+    },
+    {
+      "puzzles": 125,
+      "steps": [
+        7,
+        9
+      ],
+      "avg": 7.6,
+      "states": 7919,
+      "largest": 259,
+      "actionsTested": 71271,
+      "legal": 20269,
+      "dead": 1444,
+      "swap": 80,
+      "timed": 43,
+      "irrelevantH": 0,
+      "irrelevantK": 0,
+      "hiddenH": 0,
+      "hiddenK": 0
+    }
+  ]
+}

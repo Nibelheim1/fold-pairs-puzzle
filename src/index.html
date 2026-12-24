@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,height=device-height,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#ffdfac"><meta name="apple-mobile-web-app-capable" content="yes"><title>一折成双</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{position:fixed;inset:0;margin:0;overflow:hidden;touch-action:none;overscroll-behavior:none;user-select:none;-webkit-user-select:none;font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:#704332;color:#5a3221}
+#room{position:absolute;inset:-50px;background:linear-gradient(#9dcbb2,#f5ce8c 52%,#bf7454);background-size:cover;background-position:center;filter:blur(28px) brightness(.7) saturate(.92)}
+#view{position:absolute;inset:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px);display:flex;align-items:center;justify-content:center}
+canvas{display:block;touch-action:none;cursor:pointer;box-shadow:0 0 60px #48221166;outline:none}
+#load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-flow:column;gap:16px;background:#ffedcc;font-weight:700;line-height:1.6}
+#load b{font-size:28px;color:#208871}#fill{width:154px;height:8px;border-radius:10px;background:#e7c397;overflow:hidden}#fill i{display:block;height:100%;background:#30a98b;transition:width .22s;width:8%}
+</style></head>
+<body><div id="room"></div><div id="view"><canvas id="game" aria-label="一折成双。向内滑动被子，短折一排或长折两排，让同款袜子重合。键盘方向键短折，Shift 加方向键长折，空格换爪，Z 撤回。" tabindex="0"></canvas><div id="load"><b>一折成双</b><div id="fill"><i id="progress"></i></div><span id="message">团子正在铺被子…</span></div></div>
+<!--BUNDLE-->
+</body></html>
